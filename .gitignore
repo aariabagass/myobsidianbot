@@ -1,0 +1,26 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor swap files
+*.swp
+*.swo
+*~
+
+# Obsidian UI layout cache & trash
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# Defensive secret & runtime DB exclusions (never commit bot credentials or SQLite state)
+.env
+.env.*
+*.env
+auth.json
+*.key
+*.pem
+*.db
+*.db-shm
+*.db-wal
+*.lock
+*.sock
