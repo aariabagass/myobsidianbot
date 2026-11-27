@@ -17,6 +17,8 @@ Dedicated Obsidian vault and Git repository for autonomous AI agents, isolated f
   - Inbox: `HermesAgent/00-Inbox/`
   - Logs & Changelogs: `HermesAgent/01-Logs/`
   - Knowledge: `HermesAgent/02-Knowledge/`
+    - [[VPS Scripts & Cron Inventory]]
+    - [[Daily Weather Forecast Cron]]
   - Projects: `HermesAgent/03-Projects/`
   - System Snapshots: `HermesAgent/04-System-Snapshots/`
 - **OpenClawAgent** — `OpenClawAgent/` *(reserved)*
